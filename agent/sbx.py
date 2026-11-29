@@ -5,7 +5,13 @@ the real key, so the placeholder value is fine there.
 Retries 429 / 409 IDEMPOTENCY_IN_PROGRESS / 5xx / network errors with the SAME
 Idempotency-Key, so a retried write can never create a duplicate.
 """
-import json, os, sys, time, uuid, urllib.request, urllib.error
+import json, os, ssl, sys, time, uuid, urllib.request, urllib.error
+
+try:  # macOS python.org builds often lack system CA certs; certifi fixes that
+    import certifi
+    _SSL = ssl.create_default_context(cafile=certifi.where())
+except Exception:
+    _SSL = ssl.create_default_context()
 
 
 def _load_dotenv():
@@ -40,7 +46,7 @@ def call(method, path, body=None, idem=None, headers=None, retries=5):
     for attempt in range(retries + 1):
         req = urllib.request.Request(BASE + path, data=data, method=method, headers=h)
         try:
-            with urllib.request.urlopen(req, timeout=60) as r:
+            with urllib.request.urlopen(req, timeout=60, context=_SSL) as r:
                 raw = r.read()
                 return r.status, (json.loads(raw) if raw else None), dict(r.headers)
         except urllib.error.HTTPError as e:

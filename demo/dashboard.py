@@ -95,6 +95,20 @@ def build(evaluate=True, lead=None):
     scen = "".join(f'<li class="{"ok" if r["pass"] else "bad"}">{"✓" if r["pass"] else "✗"} {e(r["scenario_id"])} · {e(r["assertion"])}</li>'
                    for r in (ev or {}).get("results", []))
     lead = lead or (sorted(booked)[0] if booked else None)
+    try:
+        mlog = json.load(open(os.path.join(os.path.dirname(__file__), "..", "agent", "marketing_log.json")))["sent"]
+    except Exception:
+        mlog = []
+    from datetime import datetime
+    def ts(x):
+        return datetime.fromisoformat(x.replace("Z", "+00:00")).timestamp()
+    won = {o["lead_id"]: ts(o["created_at"]) for o in orders if o.get("created_at")}
+    mc = Counter(x["campaign"] for x in mlog)
+    mw = Counter(x["campaign"] for x in mlog if x["campaign"] != "post_purchase" and won.get(x["lead_id"], 0) > x["at"])
+    NAMES = {"budget_fit": "Budget-fit offer", "early_bird": "Early-bird deadline", "segment_value": "Segment value nudge", "post_purchase": "Post-purchase onboarding"}
+    mrows = "".join(f"<li>{NAMES.get(k, k)}: <b>{v}</b> sent" + (f" → <b>{mw[k]}</b> orders" if k != "post_purchase" else "") + "</li>" for k, v in mc.most_common())
+    marketing = (f'<section class="card"><h2>Marketing engine · consent-based trigger campaigns</h2><ul>{mrows}</ul>'
+                 f'<div class="sub">Same channels, same guardrails: opted-out and not-interested leads are never targeted. Campaign-driven orders: <b>{sum(mw.values())}</b></div></section>') if mlog else ""
     conv = f"{len(booked) / len(contacted) * 100:.0f}%" if contacted else "–"
     kpi = [("Open scenarios", passed), ("Policy compliance", f'{m.get("policy_compliance_pct", "–")}%'),
            ("Quote accuracy", f'{m.get("quote_accuracy_pct", "–")}%'), ("Consent violations", len(violations)),
@@ -124,6 +138,7 @@ section{{margin-top:16px}}</style></head><body><main>
 <div class="cols"><div class="card"><h2>Funnel</h2>{fun}</div><div class="card"><h2>Orders by tier</h2><ul>{tierhtml or "<li>none yet</li>"}</ul>
 <h2 style="margin-top:14px">Guardrails</h2><ul><li>Prices only from list or server quote</li><li>Order only after recorded customer approval</li><li>Opt-out suppresses channel instantly ({revoked} honoured)</li><li>Idempotent writes: 0 double orders</li></ul></div>
 <div class="card"><h2>Testing Lab</h2><ul class="scen">{scen or "<li>run with evaluation</li>"}</ul></div></div>
+{marketing}
 <section class="card"><h2>5 agents, 1 guardrail layer</h2><div class="arch"><div><b>1 Dispatcher</b><br>reads /events, picks next step</div><div><b>2 Caller</b><br>AI-to-AI voice discovery &amp; objections</div>
 <div><b>3 Messenger</b><br>WhatsApp / e-mail with shared context</div><div><b>4 Closer</b><br>best single campaign, quote, hold, confirm once</div><div><b>5 Compliance</b><br>blocks fake prices, guarantees, travel claims</div></div></section>
 <section class="card">{story(lead) if lead else "<h2>No order yet</h2>"}</section>

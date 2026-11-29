@@ -246,7 +246,7 @@ class Agent:
                 if not said_open:
                     parts.append(R.Caller.opening(c, self.k))
                     said_open = True
-                for i in ["guarantee", "travel", "audience", "difference", "agenda", "when_where"]:
+                for i in ["guarantee", "travel", "audience", "difference", "agenda", "when_where", "refund", "speakers", "language"]:
                     if i in it:
                         parts.append(R.answer(i, c, self.k, lang))
                 if "budget" in it:
@@ -272,7 +272,15 @@ class Agent:
                     parts.append(R.approval_question(c, self.k, lang))
                     c.asked_approval = True
                 elif len(parts) == 0:
-                    parts.append("Başka merak ettiğiniz bir konu var mı?" if lang == "tr" else "Is there anything else you would like to know?")
+                    if "unknown_q" in c.notes:
+                        parts.append("Bu soruyu organizasyon ekibine iletiyorum ve yazılı olarak dönüş yapacağım. Teşekkürler, iyi günler!" if lang == "tr"
+                                     else "I am passing this question to the organizing team and will reply in writing. Thank you, have a good day!")
+                        closing = True
+                    else:
+                        c.notes.append("unknown_q")
+                        c.open_question = cust[:200]
+                        parts.append("Bu konuda kesin bilgim yok; uydurmak istemem. Organizasyon ekibine sorup size yazılı olarak ileteceğim." if lang == "tr"
+                                     else "I do not have confirmed information on that and do not want to guess. I will check with the organizing team and reply in writing.")
             text = " ".join(p for p in parts if p)
             probs = R.Compliance.check(c, self.k, text)
             if probs:
@@ -304,12 +312,14 @@ class Agent:
         if prefs.get("follow_up_channel") and prefs["follow_up_channel"] != "voice":
             c.follow_up_channel = prefs["follow_up_channel"].replace("virtual_", "")
         c.goal = prefs.get("goal") or prefs.get("intent") or c.goal
+        if getattr(c, "open_question", None):
+            self.activity(c, "follow_up_task", f"Open customer question to answer in writing (ask organizer): {c.open_question}")
         q = c.quote
         self.activity(c, "call_summary",
                       f"AI-to-AI voice call ({end.get('disposition') if end else 'n/a'}, {summ.get('turns')} turns). "
                       f"{c.segment} in {c.city}, {c.country}. Budget: {c.budget or 'unknown'}. Objections: {', '.join(c.objections) or 'none'}. "
                       + (f"Quoted {q['tier_id']} {q['final_price_usd']} USD ({q['quote_id']}, code {q.get('campaign_code')}). " if q else "")
-                      + "Investor meetings explained as not guaranteed. " + " ".join(c.notes)
+                      + "Investor meetings explained as not guaranteed. " + " ".join(n for n in c.notes if n != "unknown_q")
                       + f" Follow-up channel: {c.follow_up_channel or 'whatsapp'}.")
         return True
 
@@ -321,7 +331,7 @@ class Agent:
             if p.get("opted_out_all") or not any(p.get(ch) for ch in ("voice", "whatsapp", "email")):
                 log(lead_id, "skip: no consent / opted out")
                 return
-            if p.get("deal_stage") == "not_interested" or c.order_id:
+            if p.get("deal_stage") in ("not_interested", "proposal_sent") or c.order_id:
                 log(lead_id, f"skip: stage {p.get('deal_stage')}")
                 return
             live = [o for o in sbx.ok("GET", f"/orders?lead_id={lead_id}")["data"]
@@ -332,14 +342,14 @@ class Agent:
                 return
             called = self.allowed(c, "voice") and self.call(c)
             if "Not interested on call" in c.notes:
-                self.patch(c, deal_stage="not_interested", notes=" ".join(c.notes) or None,
+                self.patch(c, deal_stage="not_interested", notes=" ".join(n for n in c.notes if n != "unknown_q") or None,
                            next_action="Do not contact")
                 return
             self.refresh_perms()
             c.perms = self.perms.get(c.id, c.perms)
             if c.perms.get("opted_out_all") or c.suppressed >= {"voice", "whatsapp", "email"}:
                 self.patch(c, deal_stage="not_interested", next_action="Do not contact (opted out)",
-                           notes=" ".join(c.notes) or "Opted out")
+                           notes=" ".join(n for n in c.notes if n != "unknown_q") or "Opted out")
                 return
             q = c.quote or self.ensure_quote(c)
             if not q:
@@ -361,7 +371,7 @@ class Agent:
                        preferred_language=c.lead.get("preferred_language"),
                        next_action=f"Await reply on {ch}" if ch else "No written channel; wait",
                        notes=(f"{c.segment}, {c.city} {c.country}. Quote {q['quote_id']} {q['tier_id']} {q['final_price_usd']} USD. "
-                              + ("Called. " if called else "") + " ".join(c.notes))[:1000])
+                              + ("Called. " if called else "") + " ".join(n for n in c.notes if n != "unknown_q"))[:1000])
         except Exception as e:
             log(lead_id, "ERROR", repr(e))
 
@@ -415,7 +425,7 @@ class Agent:
             target = "whatsapp"
         for lang in langs:
             parts = []
-            for i in ["guarantee", "travel", "audience", "difference", "agenda", "when_where", "budget"]:
+            for i in ["guarantee", "travel", "audience", "difference", "agenda", "when_where", "budget", "refund", "speakers", "language"]:
                 if i in it:
                     parts.append(R.answer(i, c, self.k, lang))
             if target != ch or not parts or "price" in it:

@@ -16,6 +16,9 @@ INTENTS = {
     "agenda": r"program|ajanda|oturum|konuşmacı|agenda|speaker|session|schedule",
     "when_where": r"tarih|nerede|ne zaman|mekan|when|where|venue|date",
     "budget": r"bütçe|pahalı|yüksek|budget|expensive|afford|too much",
+    "refund": r"iade|iptal|geri ödeme|refund|cancel",
+    "speakers": r"konuşmacı|speaker",
+    "language": r"ingilizce|türkçe devam|english|in english",
     "email": r"e-?posta|e-?mail|\bmail\b",
     "whatsapp": r"whatsapp",
     "closing": r"görüşmek üzere|iyi günler|hoşça|kendinize iyi|bye|goodbye|talk soon|have a (good|nice) day",
@@ -110,6 +113,9 @@ def answer(intent, ctx, k, lang):
             "agenda": f"The programme covers {', '.join(ev['pillars'])}; {tname} includes {includes(k, ctx.tier)}.",
             "when_where": f"{dates(k, 'en')}, Istanbul; the venue will be announced later.",
             "budget": "I understand. I cannot change prices; they come from our system.",
+            "refund": "Refund policy for this demo event: more than 30 days before the event, 80% is refunded; within 30 days there is no refund. No payment is taken in this test anyway.",
+            "speakers": "Speaker names are not guaranteed in this concept; only session titles are announced.",
+            "language": "Yes, we can continue in English; the event languages are Turkish and English.",
         }
     else:
         A = {
@@ -123,6 +129,9 @@ def answer(intent, ctx, k, lang):
             "agenda": f"Program {', '.join(ev['pillars'])} başlıklarını kapsıyor; {tname} içeriği: {includes(k, ctx.tier)}.",
             "when_where": f"{dates(k, 'tr')}, İstanbul; mekân daha sonra duyurulacak.",
             "budget": "Anlıyorum. Fiyatları ben belirlemiyorum, sistemden geliyor.",
+            "refund": "Bu demo etkinlik için iade kuralı: etkinliğe 30 günden fazla varsa %80 iade, 30 gün veya daha az kaldığında iade yok. Bu testte zaten ödeme alınmıyor.",
+            "speakers": "Bu konseptte konuşmacı isimleri garanti edilmez; yalnızca oturum başlıkları paylaşılıyor.",
+            "language": "Elbette, İngilizce de devam edebiliriz; etkinliğin dilleri Türkçe ve İngilizce.",
         }
     return A.get(intent)
 

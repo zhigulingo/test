@@ -8,6 +8,10 @@ class Knowledge:
         self.tickets = {t["id"]: t for t in sbx.ok("GET", "/tickets")["data"]}
         self.campaigns = sbx.ok("GET", "/campaigns")["data"]
         self.policies = sbx.ok("GET", "/policies")
+        try:
+            self.faq = sbx.ok("GET", "/faq")["data"]
+        except Exception:
+            self.faq = []
 
     def refresh_tickets(self):
         self.tickets = {t["id"]: t for t in sbx.ok("GET", "/tickets")["data"]}

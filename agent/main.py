@@ -271,6 +271,8 @@ class Agent:
                 elif priced and not c.asked_approval:
                     parts.append(R.approval_question(c, self.k, lang))
                     c.asked_approval = True
+                elif len(parts) == 0 and (ans := R.llm_answer(c, self.k, cust, lang)):
+                    parts.append(ans)
                 elif len(parts) == 0:
                     if "unknown_q" in c.notes:
                         parts.append("Bu soruyu organizasyon ekibine iletiyorum ve yazılı olarak dönüş yapacağım. Teşekkürler, iyi günler!" if lang == "tr"
@@ -428,6 +430,8 @@ class Agent:
             for i in ["guarantee", "travel", "audience", "difference", "agenda", "when_where", "budget", "refund", "speakers", "language"]:
                 if i in it:
                     parts.append(R.answer(i, c, self.k, lang))
+            if not parts and "?" in text and (ans := R.llm_answer(c, self.k, text, lang)):
+                parts.append(ans)
             if target != ch or not parts or "price" in it:
                 parts.append(R.answer("price", c, self.k, lang))
             if "budget" in it:
@@ -554,7 +558,7 @@ def main():
     ap.add_argument("--skip-outreach", action="store_true")
     a = ap.parse_args()
     agent = Agent()
-    log("run", agent.run_id, "LLM" if R.llm.enabled() else "templates (no LLM key)")
+    log("run", agent.run_id, f"LLM backend: {R.llm.BACKEND}" if R.llm.enabled() else "templates (no LLM key)")
     if a.leads:
         targets = a.leads.split(",")
     elif a.all:

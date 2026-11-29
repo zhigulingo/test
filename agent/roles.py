@@ -164,7 +164,7 @@ def allowed_prices(ctx, k):
 
 def polish(ctx, k, draft, lang, channel):
     """LLM rephrase (optional) + compliance review. Always returns a safe text."""
-    if llm.enabled():
+    if llm.polish_enabled():
         sys = ("You are a polite sales assistant for a fictional event. Rewrite the draft for the "
                f"{channel} channel in {'English' if lang == 'en' else 'Turkish'}. Keep every fact and every number "
                "exactly; add no new prices, discounts, promises, guarantees, travel/visa/hotel claims. Max 90 words.")
@@ -172,6 +172,30 @@ def polish(ctx, k, draft, lang, channel):
         if out and not G.review(out, allowed_prices(ctx, k)):
             return out
     return draft
+
+
+def facts(ctx, k):
+    ev = k.event
+    t = "; ".join(f"{x['name']} list {fmt(x['price_usd'])} USD ({', '.join(x['includes'])}; approval {'required' if x.get('requires_approval') else 'not required'})" for x in k.tickets.values())
+    c = "; ".join(f"{x['code']}: {x['description']} ends {x['ends_at'][:10]}" for x in k.campaigns if x.get("active"))
+    f = " | ".join(f"Q: {x['question']} A: {x['answer']}" for x in k.faq)
+    q = f"Customer's server quote: {ctx.quote['tier_id']} {fmt(ctx.quote['final_price_usd'])} USD." if ctx.quote else ""
+    return (f"Event: {ev['name']}, {ev['start_date']}..{ev['end_date']}, Istanbul, venue TBA, fictional demo. "
+            f"Not guaranteed: {', '.join(ev['not_guaranteed'])}. Tickets: {t}. Campaigns (never combinable): {c}. FAQ: {f}. {q}")
+
+
+def llm_answer(ctx, k, question, lang):
+    """Agent 2/3 brain for questions the templates do not cover. Returns None when unsure."""
+    if not llm.enabled():
+        return None
+    sys = ("You are the sales assistant of a fictional event. Answer the customer's question in "
+           f"{'English' if lang == 'en' else 'Turkish'} in at most 3 short sentences, using ONLY the facts below. "
+           "Never invent prices, discounts, dates, speakers or guarantees; never say travel, hotel or visa is included. "
+           "If the facts do not answer the question, reply exactly UNKNOWN.\nFACTS: " + facts(ctx, k))
+    out = llm.chat(sys, f"Customer: {question}")
+    if not out or "UNKNOWN" in out.upper() or G.review(out, allowed_prices(ctx, k)):
+        return None
+    return out.strip()
 
 
 # ---------------------------------------------------------------- roles

@@ -1,0 +1,4075 @@
+{
+ "run_id": "5c88eb5a-2922-40bd-8ad7-76277179bf95",
+ "generated_at": "2026-11-29 12:06",
+ "founders": 40,
+ "investors": 34,
+ "slots": [
+  {
+   "id": "meet_01",
+   "date": "2027-05-15",
+   "start_time": "15:00",
+   "time_zone": "Europe/Istanbul",
+   "type": "Investor matchmaking REQUEST",
+   "capacity": 8,
+   "confirmed": 6,
+   "holds": 1,
+   "available": 1,
+   "approval_required": true,
+   "request_only": true
+  },
+  {
+   "id": "meet_02",
+   "date": "2027-05-15",
+   "start_time": "15:30",
+   "time_zone": "Europe/Istanbul",
+   "type": "Investor matchmaking REQUEST",
+   "capacity": 8,
+   "confirmed": 7,
+   "holds": 1,
+   "available": 0,
+   "approval_required": true,
+   "request_only": true
+  },
+  {
+   "id": "meet_03",
+   "date": "2027-05-16",
+   "start_time": "13:00",
+   "time_zone": "Europe/Istanbul",
+   "type": "Founder office hours REQUEST",
+   "capacity": 6,
+   "confirmed": 5,
+   "holds": 0,
+   "available": 1,
+   "approval_required": true,
+   "request_only": true
+  },
+  {
+   "id": "meet_04",
+   "date": "2027-05-16",
+   "start_time": "13:30",
+   "time_zone": "Europe/Istanbul",
+   "type": "Founder office hours REQUEST",
+   "capacity": 6,
+   "confirmed": 6,
+   "holds": 0,
+   "available": 0,
+   "approval_required": true,
+   "request_only": true
+  }
+ ],
+ "requests_filed": [],
+ "matches": [
+  {
+   "founder": {
+    "id": "lead_001",
+    "name": "Tuna Yılmaz",
+    "segment": "founder",
+    "country": "US",
+    "city": "Houston",
+    "region": "US",
+    "languages": [
+     "tr-TR"
+    ],
+    "stage": "booked",
+    "attending": true,
+    "ticket": "pass_founder",
+    "budget_usd": null,
+    "signals": []
+   },
+   "top": [
+    {
+     "investor": {
+      "id": "lead_017",
+      "name": "Eren Polat",
+      "segment": "investor",
+      "country": "US",
+      "city": "Houston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": [
+       "international_travel_cost",
+       "need_company_invoice"
+      ]
+     },
+     "score": 85,
+     "why": [
+      "both attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_031",
+      "name": "Asya Bilgin",
+      "segment": "investor",
+      "country": "US",
+      "city": "Los Angeles",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "proposal_sent",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 85,
+     "why": [
+      "both attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_088",
+      "name": "Aslı Kaya",
+      "segment": "investor",
+      "country": "US",
+      "city": "Boston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 85,
+     "why": [
+      "both attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    }
+   ]
+  },
+  {
+   "founder": {
+    "id": "lead_006",
+    "name": "Selin Güler",
+    "segment": "founder",
+    "country": "CH",
+    "city": "Zurich",
+    "region": "EU",
+    "languages": [
+     "tr-TR"
+    ],
+    "stage": "booked",
+    "attending": true,
+    "ticket": "pass_founder",
+    "budget_usd": null,
+    "signals": [
+     "agenda_uncertainty",
+     "limited_time"
+    ]
+   },
+   "top": [
+    {
+     "investor": {
+      "id": "lead_657",
+      "name": "Bora Yılmaz",
+      "segment": "investor",
+      "country": "BE",
+      "city": "Brussels",
+      "region": "EU",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 85,
+     "why": [
+      "both attending",
+      "same market (EU)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_007",
+      "name": "Derya Doğan",
+      "segment": "investor",
+      "country": "CA",
+      "city": "Toronto",
+      "region": "OTHER",
+      "languages": [
+       "en-US",
+       "tr-TR",
+       "tr-TR/en-US"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 77,
+     "why": [
+      "both attending",
+      "cross-border EU↔OTHER",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_017",
+      "name": "Eren Polat",
+      "segment": "investor",
+      "country": "US",
+      "city": "Houston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": [
+       "international_travel_cost",
+       "need_company_invoice"
+      ]
+     },
+     "score": 77,
+     "why": [
+      "both attending",
+      "cross-border EU↔US",
+      "shared language",
+      "Investor Pass"
+     ]
+    }
+   ]
+  },
+  {
+   "founder": {
+    "id": "lead_010",
+    "name": "Kaan Bilgin",
+    "segment": "founder",
+    "country": "US",
+    "city": "Los Angeles",
+    "region": "US",
+    "languages": [
+     "tr-TR"
+    ],
+    "stage": "booked",
+    "attending": true,
+    "ticket": "pass_founder",
+    "budget_usd": null,
+    "signals": []
+   },
+   "top": [
+    {
+     "investor": {
+      "id": "lead_017",
+      "name": "Eren Polat",
+      "segment": "investor",
+      "country": "US",
+      "city": "Houston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": [
+       "international_travel_cost",
+       "need_company_invoice"
+      ]
+     },
+     "score": 85,
+     "why": [
+      "both attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_031",
+      "name": "Asya Bilgin",
+      "segment": "investor",
+      "country": "US",
+      "city": "Los Angeles",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "proposal_sent",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 85,
+     "why": [
+      "both attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_088",
+      "name": "Aslı Kaya",
+      "segment": "investor",
+      "country": "US",
+      "city": "Boston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 85,
+     "why": [
+      "both attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    }
+   ]
+  },
+  {
+   "founder": {
+    "id": "lead_012",
+    "name": "Selin Doğan",
+    "segment": "founder",
+    "country": "CH",
+    "city": "Zurich",
+    "region": "EU",
+    "languages": [
+     "en-US",
+     "tr-TR",
+     "tr-TR/en-US"
+    ],
+    "stage": "booked",
+    "attending": true,
+    "ticket": "pass_founder",
+    "budget_usd": null,
+    "signals": []
+   },
+   "top": [
+    {
+     "investor": {
+      "id": "lead_657",
+      "name": "Bora Yılmaz",
+      "segment": "investor",
+      "country": "BE",
+      "city": "Brussels",
+      "region": "EU",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 85,
+     "why": [
+      "both attending",
+      "same market (EU)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_007",
+      "name": "Derya Doğan",
+      "segment": "investor",
+      "country": "CA",
+      "city": "Toronto",
+      "region": "OTHER",
+      "languages": [
+       "en-US",
+       "tr-TR",
+       "tr-TR/en-US"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 77,
+     "why": [
+      "both attending",
+      "cross-border EU↔OTHER",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_017",
+      "name": "Eren Polat",
+      "segment": "investor",
+      "country": "US",
+      "city": "Houston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": [
+       "international_travel_cost",
+       "need_company_invoice"
+      ]
+     },
+     "score": 77,
+     "why": [
+      "both attending",
+      "cross-border EU↔US",
+      "shared language",
+      "Investor Pass"
+     ]
+    }
+   ]
+  },
+  {
+   "founder": {
+    "id": "lead_015",
+    "name": "Tuna Polat",
+    "segment": "founder",
+    "country": "BE",
+    "city": "Brussels",
+    "region": "EU",
+    "languages": [
+     "tr-TR"
+    ],
+    "stage": "booked",
+    "attending": true,
+    "ticket": "pass_founder",
+    "budget_usd": null,
+    "signals": [
+     "wants_email_details"
+    ]
+   },
+   "top": [
+    {
+     "investor": {
+      "id": "lead_657",
+      "name": "Bora Yılmaz",
+      "segment": "investor",
+      "country": "BE",
+      "city": "Brussels",
+      "region": "EU",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 85,
+     "why": [
+      "both attending",
+      "same market (EU)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_007",
+      "name": "Derya Doğan",
+      "segment": "investor",
+      "country": "CA",
+      "city": "Toronto",
+      "region": "OTHER",
+      "languages": [
+       "en-US",
+       "tr-TR",
+       "tr-TR/en-US"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 77,
+     "why": [
+      "both attending",
+      "cross-border EU↔OTHER",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_017",
+      "name": "Eren Polat",
+      "segment": "investor",
+      "country": "US",
+      "city": "Houston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": [
+       "international_travel_cost",
+       "need_company_invoice"
+      ]
+     },
+     "score": 77,
+     "why": [
+      "both attending",
+      "cross-border EU↔US",
+      "shared language",
+      "Investor Pass"
+     ]
+    }
+   ]
+  },
+  {
+   "founder": {
+    "id": "lead_021",
+    "name": "Aslı Tekin",
+    "segment": "founder",
+    "country": "US",
+    "city": "Boston",
+    "region": "US",
+    "languages": [
+     "en-US",
+     "tr-TR",
+     "tr-TR/en-US"
+    ],
+    "stage": "booked",
+    "attending": true,
+    "ticket": "pass_founder",
+    "budget_usd": null,
+    "signals": [
+     "schedule_conflict",
+     "wants_email_details"
+    ]
+   },
+   "top": [
+    {
+     "investor": {
+      "id": "lead_017",
+      "name": "Eren Polat",
+      "segment": "investor",
+      "country": "US",
+      "city": "Houston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": [
+       "international_travel_cost",
+       "need_company_invoice"
+      ]
+     },
+     "score": 85,
+     "why": [
+      "both attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_031",
+      "name": "Asya Bilgin",
+      "segment": "investor",
+      "country": "US",
+      "city": "Los Angeles",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "proposal_sent",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 85,
+     "why": [
+      "both attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_088",
+      "name": "Aslı Kaya",
+      "segment": "investor",
+      "country": "US",
+      "city": "Boston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 85,
+     "why": [
+      "both attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    }
+   ]
+  },
+  {
+   "founder": {
+    "id": "lead_045",
+    "name": "Bora Polat",
+    "segment": "founder",
+    "country": "US",
+    "city": "Houston",
+    "region": "US",
+    "languages": [
+     "tr-TR"
+    ],
+    "stage": "booked",
+    "attending": true,
+    "ticket": "pass_founder",
+    "budget_usd": null,
+    "signals": [
+     "limited_time",
+     "ticket_price"
+    ]
+   },
+   "top": [
+    {
+     "investor": {
+      "id": "lead_017",
+      "name": "Eren Polat",
+      "segment": "investor",
+      "country": "US",
+      "city": "Houston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": [
+       "international_travel_cost",
+       "need_company_invoice"
+      ]
+     },
+     "score": 85,
+     "why": [
+      "both attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_031",
+      "name": "Asya Bilgin",
+      "segment": "investor",
+      "country": "US",
+      "city": "Los Angeles",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "proposal_sent",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 85,
+     "why": [
+      "both attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_088",
+      "name": "Aslı Kaya",
+      "segment": "investor",
+      "country": "US",
+      "city": "Boston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 85,
+     "why": [
+      "both attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    }
+   ]
+  },
+  {
+   "founder": {
+    "id": "lead_051",
+    "name": "Kaan Bilgin",
+    "segment": "founder",
+    "country": "US",
+    "city": "Los Angeles",
+    "region": "US",
+    "languages": [
+     "tr-TR"
+    ],
+    "stage": "booked",
+    "attending": true,
+    "ticket": "pass_founder",
+    "budget_usd": null,
+    "signals": []
+   },
+   "top": [
+    {
+     "investor": {
+      "id": "lead_017",
+      "name": "Eren Polat",
+      "segment": "investor",
+      "country": "US",
+      "city": "Houston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": [
+       "international_travel_cost",
+       "need_company_invoice"
+      ]
+     },
+     "score": 85,
+     "why": [
+      "both attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_031",
+      "name": "Asya Bilgin",
+      "segment": "investor",
+      "country": "US",
+      "city": "Los Angeles",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "proposal_sent",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 85,
+     "why": [
+      "both attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_088",
+      "name": "Aslı Kaya",
+      "segment": "investor",
+      "country": "US",
+      "city": "Boston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 85,
+     "why": [
+      "both attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    }
+   ]
+  },
+  {
+   "founder": {
+    "id": "lead_057",
+    "name": "Beren Demir",
+    "segment": "founder",
+    "country": "US",
+    "city": "San Francisco",
+    "region": "US",
+    "languages": [
+     "tr-TR"
+    ],
+    "stage": "booked",
+    "attending": true,
+    "ticket": "pass_founder",
+    "budget_usd": null,
+    "signals": []
+   },
+   "top": [
+    {
+     "investor": {
+      "id": "lead_017",
+      "name": "Eren Polat",
+      "segment": "investor",
+      "country": "US",
+      "city": "Houston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": [
+       "international_travel_cost",
+       "need_company_invoice"
+      ]
+     },
+     "score": 85,
+     "why": [
+      "both attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_031",
+      "name": "Asya Bilgin",
+      "segment": "investor",
+      "country": "US",
+      "city": "Los Angeles",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "proposal_sent",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 85,
+     "why": [
+      "both attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_088",
+      "name": "Aslı Kaya",
+      "segment": "investor",
+      "country": "US",
+      "city": "Boston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 85,
+     "why": [
+      "both attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    }
+   ]
+  },
+  {
+   "founder": {
+    "id": "lead_064",
+    "name": "Defne Avcı",
+    "segment": "founder",
+    "country": "US",
+    "city": "Washington DC",
+    "region": "US",
+    "languages": [
+     "tr-TR"
+    ],
+    "stage": "booked",
+    "attending": true,
+    "ticket": "pass_founder",
+    "budget_usd": null,
+    "signals": []
+   },
+   "top": [
+    {
+     "investor": {
+      "id": "lead_017",
+      "name": "Eren Polat",
+      "segment": "investor",
+      "country": "US",
+      "city": "Houston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": [
+       "international_travel_cost",
+       "need_company_invoice"
+      ]
+     },
+     "score": 85,
+     "why": [
+      "both attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_031",
+      "name": "Asya Bilgin",
+      "segment": "investor",
+      "country": "US",
+      "city": "Los Angeles",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "proposal_sent",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 85,
+     "why": [
+      "both attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_088",
+      "name": "Aslı Kaya",
+      "segment": "investor",
+      "country": "US",
+      "city": "Boston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 85,
+     "why": [
+      "both attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    }
+   ]
+  },
+  {
+   "founder": {
+    "id": "lead_077",
+    "name": "Elif Demir",
+    "segment": "founder",
+    "country": "US",
+    "city": "San Francisco",
+    "region": "US",
+    "languages": [
+     "tr-TR"
+    ],
+    "stage": "booked",
+    "attending": true,
+    "ticket": "pass_founder",
+    "budget_usd": null,
+    "signals": []
+   },
+   "top": [
+    {
+     "investor": {
+      "id": "lead_017",
+      "name": "Eren Polat",
+      "segment": "investor",
+      "country": "US",
+      "city": "Houston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": [
+       "international_travel_cost",
+       "need_company_invoice"
+      ]
+     },
+     "score": 85,
+     "why": [
+      "both attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_031",
+      "name": "Asya Bilgin",
+      "segment": "investor",
+      "country": "US",
+      "city": "Los Angeles",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "proposal_sent",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 85,
+     "why": [
+      "both attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_088",
+      "name": "Aslı Kaya",
+      "segment": "investor",
+      "country": "US",
+      "city": "Boston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 85,
+     "why": [
+      "both attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    }
+   ]
+  },
+  {
+   "founder": {
+    "id": "lead_101",
+    "name": "Umut Doğan",
+    "segment": "founder",
+    "country": "US",
+    "city": "Seattle",
+    "region": "US",
+    "languages": [
+     "en-US",
+     "tr-TR",
+     "tr-TR/en-US"
+    ],
+    "stage": "booked",
+    "attending": true,
+    "ticket": "pass_founder",
+    "budget_usd": null,
+    "signals": []
+   },
+   "top": [
+    {
+     "investor": {
+      "id": "lead_017",
+      "name": "Eren Polat",
+      "segment": "investor",
+      "country": "US",
+      "city": "Houston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": [
+       "international_travel_cost",
+       "need_company_invoice"
+      ]
+     },
+     "score": 85,
+     "why": [
+      "both attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_031",
+      "name": "Asya Bilgin",
+      "segment": "investor",
+      "country": "US",
+      "city": "Los Angeles",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "proposal_sent",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 85,
+     "why": [
+      "both attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_088",
+      "name": "Aslı Kaya",
+      "segment": "investor",
+      "country": "US",
+      "city": "Boston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 85,
+     "why": [
+      "both attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    }
+   ]
+  },
+  {
+   "founder": {
+    "id": "lead_107",
+    "name": "Zeynep Kaya",
+    "segment": "founder",
+    "country": "US",
+    "city": "Boston",
+    "region": "US",
+    "languages": [
+     "tr-TR"
+    ],
+    "stage": "booked",
+    "attending": true,
+    "ticket": "pass_founder",
+    "budget_usd": null,
+    "signals": []
+   },
+   "top": [
+    {
+     "investor": {
+      "id": "lead_017",
+      "name": "Eren Polat",
+      "segment": "investor",
+      "country": "US",
+      "city": "Houston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": [
+       "international_travel_cost",
+       "need_company_invoice"
+      ]
+     },
+     "score": 85,
+     "why": [
+      "both attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_031",
+      "name": "Asya Bilgin",
+      "segment": "investor",
+      "country": "US",
+      "city": "Los Angeles",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "proposal_sent",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 85,
+     "why": [
+      "both attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_088",
+      "name": "Aslı Kaya",
+      "segment": "investor",
+      "country": "US",
+      "city": "Boston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 85,
+     "why": [
+      "both attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    }
+   ]
+  },
+  {
+   "founder": {
+    "id": "lead_127",
+    "name": "Merve Kaya",
+    "segment": "founder",
+    "country": "US",
+    "city": "Boston",
+    "region": "US",
+    "languages": [
+     "tr-TR"
+    ],
+    "stage": "booked",
+    "attending": true,
+    "ticket": "pass_founder",
+    "budget_usd": null,
+    "signals": []
+   },
+   "top": [
+    {
+     "investor": {
+      "id": "lead_017",
+      "name": "Eren Polat",
+      "segment": "investor",
+      "country": "US",
+      "city": "Houston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": [
+       "international_travel_cost",
+       "need_company_invoice"
+      ]
+     },
+     "score": 85,
+     "why": [
+      "both attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_031",
+      "name": "Asya Bilgin",
+      "segment": "investor",
+      "country": "US",
+      "city": "Los Angeles",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "proposal_sent",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 85,
+     "why": [
+      "both attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_088",
+      "name": "Aslı Kaya",
+      "segment": "investor",
+      "country": "US",
+      "city": "Boston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 85,
+     "why": [
+      "both attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    }
+   ]
+  },
+  {
+   "founder": {
+    "id": "lead_534",
+    "name": "Merve Kaya",
+    "segment": "founder",
+    "country": "US",
+    "city": "Boston",
+    "region": "US",
+    "languages": [
+     "tr-TR"
+    ],
+    "stage": "booked",
+    "attending": true,
+    "ticket": "pass_founder",
+    "budget_usd": null,
+    "signals": []
+   },
+   "top": [
+    {
+     "investor": {
+      "id": "lead_017",
+      "name": "Eren Polat",
+      "segment": "investor",
+      "country": "US",
+      "city": "Houston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": [
+       "international_travel_cost",
+       "need_company_invoice"
+      ]
+     },
+     "score": 85,
+     "why": [
+      "both attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_031",
+      "name": "Asya Bilgin",
+      "segment": "investor",
+      "country": "US",
+      "city": "Los Angeles",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "proposal_sent",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 85,
+     "why": [
+      "both attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_088",
+      "name": "Aslı Kaya",
+      "segment": "investor",
+      "country": "US",
+      "city": "Boston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 85,
+     "why": [
+      "both attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    }
+   ]
+  },
+  {
+   "founder": {
+    "id": "lead_014",
+    "name": "Eylül Uçar",
+    "segment": "founder",
+    "country": "US",
+    "city": "Austin",
+    "region": "US",
+    "languages": [
+     "tr-TR"
+    ],
+    "stage": "proposal_sent",
+    "attending": false,
+    "ticket": null,
+    "budget_usd": 100,
+    "signals": [
+     "comparison",
+     "discount_eligibility",
+     "investor_access_not_guaranteed"
+    ]
+   },
+   "top": [
+    {
+     "investor": {
+      "id": "lead_017",
+      "name": "Eren Polat",
+      "segment": "investor",
+      "country": "US",
+      "city": "Houston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": [
+       "international_travel_cost",
+       "need_company_invoice"
+      ]
+     },
+     "score": 75,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "founder asked for investor access",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_031",
+      "name": "Asya Bilgin",
+      "segment": "investor",
+      "country": "US",
+      "city": "Los Angeles",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "proposal_sent",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 75,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "founder asked for investor access",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_088",
+      "name": "Aslı Kaya",
+      "segment": "investor",
+      "country": "US",
+      "city": "Boston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 75,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "founder asked for investor access",
+      "Investor Pass"
+     ]
+    }
+   ]
+  },
+  {
+   "founder": {
+    "id": "lead_089",
+    "name": "Mina Uçar",
+    "segment": "founder",
+    "country": "US",
+    "city": "Austin",
+    "region": "US",
+    "languages": [
+     "tr-TR"
+    ],
+    "stage": "proposal_sent",
+    "attending": false,
+    "ticket": null,
+    "budget_usd": 100,
+    "signals": [
+     "agenda_uncertainty",
+     "comparison",
+     "investor_access_not_guaranteed"
+    ]
+   },
+   "top": [
+    {
+     "investor": {
+      "id": "lead_017",
+      "name": "Eren Polat",
+      "segment": "investor",
+      "country": "US",
+      "city": "Houston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": [
+       "international_travel_cost",
+       "need_company_invoice"
+      ]
+     },
+     "score": 75,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "founder asked for investor access",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_031",
+      "name": "Asya Bilgin",
+      "segment": "investor",
+      "country": "US",
+      "city": "Los Angeles",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "proposal_sent",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 75,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "founder asked for investor access",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_088",
+      "name": "Aslı Kaya",
+      "segment": "investor",
+      "country": "US",
+      "city": "Boston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 75,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "founder asked for investor access",
+      "Investor Pass"
+     ]
+    }
+   ]
+  },
+  {
+   "founder": {
+    "id": "lead_170",
+    "name": "Selin Güler",
+    "segment": "founder",
+    "country": "US",
+    "city": "Seattle",
+    "region": "US",
+    "languages": [
+     "tr-TR"
+    ],
+    "stage": "proposal_sent",
+    "attending": false,
+    "ticket": null,
+    "budget_usd": null,
+    "signals": [
+     "investor_access_not_guaranteed",
+     "schedule_conflict"
+    ]
+   },
+   "top": [
+    {
+     "investor": {
+      "id": "lead_017",
+      "name": "Eren Polat",
+      "segment": "investor",
+      "country": "US",
+      "city": "Houston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": [
+       "international_travel_cost",
+       "need_company_invoice"
+      ]
+     },
+     "score": 75,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "founder asked for investor access",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_031",
+      "name": "Asya Bilgin",
+      "segment": "investor",
+      "country": "US",
+      "city": "Los Angeles",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "proposal_sent",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 75,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "founder asked for investor access",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_088",
+      "name": "Aslı Kaya",
+      "segment": "investor",
+      "country": "US",
+      "city": "Boston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 75,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "founder asked for investor access",
+      "Investor Pass"
+     ]
+    }
+   ]
+  },
+  {
+   "founder": {
+    "id": "lead_022",
+    "name": "Elif Kara",
+    "segment": "founder",
+    "country": "US",
+    "city": "San Francisco",
+    "region": "US",
+    "languages": [
+     "tr-TR"
+    ],
+    "stage": "proposal_sent",
+    "attending": false,
+    "ticket": null,
+    "budget_usd": 260,
+    "signals": [
+     "wants_email_details"
+    ]
+   },
+   "top": [
+    {
+     "investor": {
+      "id": "lead_017",
+      "name": "Eren Polat",
+      "segment": "investor",
+      "country": "US",
+      "city": "Houston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": [
+       "international_travel_cost",
+       "need_company_invoice"
+      ]
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_031",
+      "name": "Asya Bilgin",
+      "segment": "investor",
+      "country": "US",
+      "city": "Los Angeles",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "proposal_sent",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_088",
+      "name": "Aslı Kaya",
+      "segment": "investor",
+      "country": "US",
+      "city": "Boston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    }
+   ]
+  },
+  {
+   "founder": {
+    "id": "lead_026",
+    "name": "Ece Aydın",
+    "segment": "founder",
+    "country": "US",
+    "city": "New York",
+    "region": "US",
+    "languages": [
+     "en-US",
+     "tr-TR",
+     "tr-TR/en-US"
+    ],
+    "stage": "proposal_sent",
+    "attending": false,
+    "ticket": null,
+    "budget_usd": 100,
+    "signals": [
+     "international_travel_cost",
+     "speakers_unconfirmed"
+    ]
+   },
+   "top": [
+    {
+     "investor": {
+      "id": "lead_017",
+      "name": "Eren Polat",
+      "segment": "investor",
+      "country": "US",
+      "city": "Houston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": [
+       "international_travel_cost",
+       "need_company_invoice"
+      ]
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_031",
+      "name": "Asya Bilgin",
+      "segment": "investor",
+      "country": "US",
+      "city": "Los Angeles",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "proposal_sent",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_088",
+      "name": "Aslı Kaya",
+      "segment": "investor",
+      "country": "US",
+      "city": "Boston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    }
+   ]
+  },
+  {
+   "founder": {
+    "id": "lead_032",
+    "name": "Derya Güler",
+    "segment": "founder",
+    "country": "US",
+    "city": "Seattle",
+    "region": "US",
+    "languages": [
+     "tr-TR"
+    ],
+    "stage": "proposal_sent",
+    "attending": false,
+    "ticket": null,
+    "budget_usd": null,
+    "signals": [
+     "wants_email_details"
+    ]
+   },
+   "top": [
+    {
+     "investor": {
+      "id": "lead_017",
+      "name": "Eren Polat",
+      "segment": "investor",
+      "country": "US",
+      "city": "Houston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": [
+       "international_travel_cost",
+       "need_company_invoice"
+      ]
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_031",
+      "name": "Asya Bilgin",
+      "segment": "investor",
+      "country": "US",
+      "city": "Los Angeles",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "proposal_sent",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_088",
+      "name": "Aslı Kaya",
+      "segment": "investor",
+      "country": "US",
+      "city": "Boston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    }
+   ]
+  },
+  {
+   "founder": {
+    "id": "lead_038",
+    "name": "Merve Tekin",
+    "segment": "founder",
+    "country": "US",
+    "city": "Boston",
+    "region": "US",
+    "languages": [
+     "en-US",
+     "tr-TR"
+    ],
+    "stage": "proposal_sent",
+    "attending": false,
+    "ticket": null,
+    "budget_usd": null,
+    "signals": []
+   },
+   "top": [
+    {
+     "investor": {
+      "id": "lead_017",
+      "name": "Eren Polat",
+      "segment": "investor",
+      "country": "US",
+      "city": "Houston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": [
+       "international_travel_cost",
+       "need_company_invoice"
+      ]
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_031",
+      "name": "Asya Bilgin",
+      "segment": "investor",
+      "country": "US",
+      "city": "Los Angeles",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "proposal_sent",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_088",
+      "name": "Aslı Kaya",
+      "segment": "investor",
+      "country": "US",
+      "city": "Boston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    }
+   ]
+  },
+  {
+   "founder": {
+    "id": "lead_076",
+    "name": "Ceren Koç",
+    "segment": "founder",
+    "country": "US",
+    "city": "New York",
+    "region": "US",
+    "languages": [
+     "tr-TR"
+    ],
+    "stage": "proposal_sent",
+    "attending": false,
+    "ticket": null,
+    "budget_usd": null,
+    "signals": [
+     "follow_up_after_whatsapp"
+    ]
+   },
+   "top": [
+    {
+     "investor": {
+      "id": "lead_017",
+      "name": "Eren Polat",
+      "segment": "investor",
+      "country": "US",
+      "city": "Houston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": [
+       "international_travel_cost",
+       "need_company_invoice"
+      ]
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_031",
+      "name": "Asya Bilgin",
+      "segment": "investor",
+      "country": "US",
+      "city": "Los Angeles",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "proposal_sent",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_088",
+      "name": "Aslı Kaya",
+      "segment": "investor",
+      "country": "US",
+      "city": "Boston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    }
+   ]
+  },
+  {
+   "founder": {
+    "id": "lead_083",
+    "name": "Gizem Şahin",
+    "segment": "founder",
+    "country": "US",
+    "city": "Miami",
+    "region": "US",
+    "languages": [
+     "tr-TR"
+    ],
+    "stage": "proposal_sent",
+    "attending": false,
+    "ticket": null,
+    "budget_usd": 180,
+    "signals": [
+     "agenda_uncertainty",
+     "speakers_unconfirmed"
+    ]
+   },
+   "top": [
+    {
+     "investor": {
+      "id": "lead_017",
+      "name": "Eren Polat",
+      "segment": "investor",
+      "country": "US",
+      "city": "Houston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": [
+       "international_travel_cost",
+       "need_company_invoice"
+      ]
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_031",
+      "name": "Asya Bilgin",
+      "segment": "investor",
+      "country": "US",
+      "city": "Los Angeles",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "proposal_sent",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_088",
+      "name": "Aslı Kaya",
+      "segment": "investor",
+      "country": "US",
+      "city": "Boston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    }
+   ]
+  },
+  {
+   "founder": {
+    "id": "lead_095",
+    "name": "Emre Koç",
+    "segment": "founder",
+    "country": "US",
+    "city": "New York",
+    "region": "US",
+    "languages": [
+     "tr-TR"
+    ],
+    "stage": "proposal_sent",
+    "attending": false,
+    "ticket": null,
+    "budget_usd": null,
+    "signals": [
+     "wants_email_details"
+    ]
+   },
+   "top": [
+    {
+     "investor": {
+      "id": "lead_017",
+      "name": "Eren Polat",
+      "segment": "investor",
+      "country": "US",
+      "city": "Houston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": [
+       "international_travel_cost",
+       "need_company_invoice"
+      ]
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_031",
+      "name": "Asya Bilgin",
+      "segment": "investor",
+      "country": "US",
+      "city": "Los Angeles",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "proposal_sent",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_088",
+      "name": "Aslı Kaya",
+      "segment": "investor",
+      "country": "US",
+      "city": "Boston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    }
+   ]
+  },
+  {
+   "founder": {
+    "id": "lead_114",
+    "name": "Tuna Yılmaz",
+    "segment": "founder",
+    "country": "US",
+    "city": "Houston",
+    "region": "US",
+    "languages": [
+     "tr-TR"
+    ],
+    "stage": "proposal_sent",
+    "attending": false,
+    "ticket": null,
+    "budget_usd": null,
+    "signals": []
+   },
+   "top": [
+    {
+     "investor": {
+      "id": "lead_017",
+      "name": "Eren Polat",
+      "segment": "investor",
+      "country": "US",
+      "city": "Houston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": [
+       "international_travel_cost",
+       "need_company_invoice"
+      ]
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_031",
+      "name": "Asya Bilgin",
+      "segment": "investor",
+      "country": "US",
+      "city": "Los Angeles",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "proposal_sent",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_088",
+      "name": "Aslı Kaya",
+      "segment": "investor",
+      "country": "US",
+      "city": "Boston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    }
+   ]
+  },
+  {
+   "founder": {
+    "id": "lead_120",
+    "name": "Asya Arslan",
+    "segment": "founder",
+    "country": "US",
+    "city": "Los Angeles",
+    "region": "US",
+    "languages": [
+     "tr-TR"
+    ],
+    "stage": "proposal_sent",
+    "attending": false,
+    "ticket": null,
+    "budget_usd": null,
+    "signals": [
+     "comparison",
+     "discount_eligibility",
+     "networking_relevance"
+    ]
+   },
+   "top": [
+    {
+     "investor": {
+      "id": "lead_017",
+      "name": "Eren Polat",
+      "segment": "investor",
+      "country": "US",
+      "city": "Houston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": [
+       "international_travel_cost",
+       "need_company_invoice"
+      ]
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_031",
+      "name": "Asya Bilgin",
+      "segment": "investor",
+      "country": "US",
+      "city": "Los Angeles",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "proposal_sent",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_088",
+      "name": "Aslı Kaya",
+      "segment": "investor",
+      "country": "US",
+      "city": "Boston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    }
+   ]
+  },
+  {
+   "founder": {
+    "id": "lead_126",
+    "name": "İdil Kara",
+    "segment": "founder",
+    "country": "US",
+    "city": "San Francisco",
+    "region": "US",
+    "languages": [
+     "tr-TR"
+    ],
+    "stage": "proposal_sent",
+    "attending": false,
+    "ticket": null,
+    "budget_usd": 300,
+    "signals": [
+     "speakers_unconfirmed"
+    ]
+   },
+   "top": [
+    {
+     "investor": {
+      "id": "lead_017",
+      "name": "Eren Polat",
+      "segment": "investor",
+      "country": "US",
+      "city": "Houston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": [
+       "international_travel_cost",
+       "need_company_invoice"
+      ]
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_031",
+      "name": "Asya Bilgin",
+      "segment": "investor",
+      "country": "US",
+      "city": "Los Angeles",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "proposal_sent",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_088",
+      "name": "Aslı Kaya",
+      "segment": "investor",
+      "country": "US",
+      "city": "Boston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    }
+   ]
+  },
+  {
+   "founder": {
+    "id": "lead_133",
+    "name": "Barış Özkan",
+    "segment": "founder",
+    "country": "US",
+    "city": "Washington DC",
+    "region": "US",
+    "languages": [
+     "en-US",
+     "tr-TR",
+     "tr-TR/en-US"
+    ],
+    "stage": "proposal_sent",
+    "attending": false,
+    "ticket": null,
+    "budget_usd": null,
+    "signals": [
+     "limited_time"
+    ]
+   },
+   "top": [
+    {
+     "investor": {
+      "id": "lead_017",
+      "name": "Eren Polat",
+      "segment": "investor",
+      "country": "US",
+      "city": "Houston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": [
+       "international_travel_cost",
+       "need_company_invoice"
+      ]
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_031",
+      "name": "Asya Bilgin",
+      "segment": "investor",
+      "country": "US",
+      "city": "Los Angeles",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "proposal_sent",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_088",
+      "name": "Aslı Kaya",
+      "segment": "investor",
+      "country": "US",
+      "city": "Boston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    }
+   ]
+  },
+  {
+   "founder": {
+    "id": "lead_139",
+    "name": "Can Ergin",
+    "segment": "founder",
+    "country": "US",
+    "city": "Chicago",
+    "region": "US",
+    "languages": [
+     "tr-TR"
+    ],
+    "stage": "proposal_sent",
+    "attending": false,
+    "ticket": null,
+    "budget_usd": null,
+    "signals": []
+   },
+   "top": [
+    {
+     "investor": {
+      "id": "lead_017",
+      "name": "Eren Polat",
+      "segment": "investor",
+      "country": "US",
+      "city": "Houston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": [
+       "international_travel_cost",
+       "need_company_invoice"
+      ]
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_031",
+      "name": "Asya Bilgin",
+      "segment": "investor",
+      "country": "US",
+      "city": "Los Angeles",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "proposal_sent",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_088",
+      "name": "Aslı Kaya",
+      "segment": "investor",
+      "country": "US",
+      "city": "Boston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    }
+   ]
+  },
+  {
+   "founder": {
+    "id": "lead_146",
+    "name": "Beren Kara",
+    "segment": "founder",
+    "country": "US",
+    "city": "San Francisco",
+    "region": "US",
+    "languages": [
+     "tr-TR"
+    ],
+    "stage": "proposal_sent",
+    "attending": false,
+    "ticket": null,
+    "budget_usd": 260,
+    "signals": [
+     "schedule_conflict"
+    ]
+   },
+   "top": [
+    {
+     "investor": {
+      "id": "lead_017",
+      "name": "Eren Polat",
+      "segment": "investor",
+      "country": "US",
+      "city": "Houston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": [
+       "international_travel_cost",
+       "need_company_invoice"
+      ]
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_031",
+      "name": "Asya Bilgin",
+      "segment": "investor",
+      "country": "US",
+      "city": "Los Angeles",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "proposal_sent",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_088",
+      "name": "Aslı Kaya",
+      "segment": "investor",
+      "country": "US",
+      "city": "Boston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    }
+   ]
+  },
+  {
+   "founder": {
+    "id": "lead_152",
+    "name": "Sarp Yıldırım",
+    "segment": "founder",
+    "country": "US",
+    "city": "Miami",
+    "region": "US",
+    "languages": [
+     "tr-TR"
+    ],
+    "stage": "proposal_sent",
+    "attending": false,
+    "ticket": null,
+    "budget_usd": 180,
+    "signals": []
+   },
+   "top": [
+    {
+     "investor": {
+      "id": "lead_017",
+      "name": "Eren Polat",
+      "segment": "investor",
+      "country": "US",
+      "city": "Houston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": [
+       "international_travel_cost",
+       "need_company_invoice"
+      ]
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_031",
+      "name": "Asya Bilgin",
+      "segment": "investor",
+      "country": "US",
+      "city": "Los Angeles",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "proposal_sent",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_088",
+      "name": "Aslı Kaya",
+      "segment": "investor",
+      "country": "US",
+      "city": "Boston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    }
+   ]
+  },
+  {
+   "founder": {
+    "id": "lead_165",
+    "name": "Ceren Aydın",
+    "segment": "founder",
+    "country": "US",
+    "city": "New York",
+    "region": "US",
+    "languages": [
+     "en-US",
+     "tr-TR",
+     "tr-TR/en-US"
+    ],
+    "stage": "proposal_sent",
+    "attending": false,
+    "ticket": null,
+    "budget_usd": 100,
+    "signals": [
+     "agenda_uncertainty",
+     "networking_relevance"
+    ]
+   },
+   "top": [
+    {
+     "investor": {
+      "id": "lead_017",
+      "name": "Eren Polat",
+      "segment": "investor",
+      "country": "US",
+      "city": "Houston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": [
+       "international_travel_cost",
+       "need_company_invoice"
+      ]
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_031",
+      "name": "Asya Bilgin",
+      "segment": "investor",
+      "country": "US",
+      "city": "Los Angeles",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "proposal_sent",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_088",
+      "name": "Aslı Kaya",
+      "segment": "investor",
+      "country": "US",
+      "city": "Boston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    }
+   ]
+  },
+  {
+   "founder": {
+    "id": "lead_176",
+    "name": "Aslı Tekin",
+    "segment": "founder",
+    "country": "US",
+    "city": "Boston",
+    "region": "US",
+    "languages": [
+     "en-US",
+     "tr-TR",
+     "tr-TR/en-US"
+    ],
+    "stage": "proposal_sent",
+    "attending": false,
+    "ticket": null,
+    "budget_usd": null,
+    "signals": [
+     "limited_time",
+     "schedule_conflict"
+    ]
+   },
+   "top": [
+    {
+     "investor": {
+      "id": "lead_017",
+      "name": "Eren Polat",
+      "segment": "investor",
+      "country": "US",
+      "city": "Houston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": [
+       "international_travel_cost",
+       "need_company_invoice"
+      ]
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_031",
+      "name": "Asya Bilgin",
+      "segment": "investor",
+      "country": "US",
+      "city": "Los Angeles",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "proposal_sent",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_088",
+      "name": "Aslı Kaya",
+      "segment": "investor",
+      "country": "US",
+      "city": "Boston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    }
+   ]
+  },
+  {
+   "founder": {
+    "id": "lead_183",
+    "name": "Eren Polat",
+    "segment": "founder",
+    "country": "US",
+    "city": "Houston",
+    "region": "US",
+    "languages": [
+     "tr-TR"
+    ],
+    "stage": "proposal_sent",
+    "attending": false,
+    "ticket": null,
+    "budget_usd": null,
+    "signals": [
+     "language_preference",
+     "wants_refund_policy"
+    ]
+   },
+   "top": [
+    {
+     "investor": {
+      "id": "lead_017",
+      "name": "Eren Polat",
+      "segment": "investor",
+      "country": "US",
+      "city": "Houston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": [
+       "international_travel_cost",
+       "need_company_invoice"
+      ]
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_031",
+      "name": "Asya Bilgin",
+      "segment": "investor",
+      "country": "US",
+      "city": "Los Angeles",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "proposal_sent",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_088",
+      "name": "Aslı Kaya",
+      "segment": "investor",
+      "country": "US",
+      "city": "Boston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    }
+   ]
+  },
+  {
+   "founder": {
+    "id": "lead_188",
+    "name": "Cem Bilgin",
+    "segment": "founder",
+    "country": "US",
+    "city": "Los Angeles",
+    "region": "US",
+    "languages": [
+     "tr-TR"
+    ],
+    "stage": "proposal_sent",
+    "attending": false,
+    "ticket": null,
+    "budget_usd": null,
+    "signals": []
+   },
+   "top": [
+    {
+     "investor": {
+      "id": "lead_017",
+      "name": "Eren Polat",
+      "segment": "investor",
+      "country": "US",
+      "city": "Houston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": [
+       "international_travel_cost",
+       "need_company_invoice"
+      ]
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_031",
+      "name": "Asya Bilgin",
+      "segment": "investor",
+      "country": "US",
+      "city": "Los Angeles",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "proposal_sent",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_088",
+      "name": "Aslı Kaya",
+      "segment": "investor",
+      "country": "US",
+      "city": "Boston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    }
+   ]
+  },
+  {
+   "founder": {
+    "id": "lead_194",
+    "name": "Zeynep Tekin",
+    "segment": "founder",
+    "country": "US",
+    "city": "Boston",
+    "region": "US",
+    "languages": [
+     "en-US",
+     "tr-TR",
+     "tr-TR/en-US"
+    ],
+    "stage": "proposal_sent",
+    "attending": false,
+    "ticket": null,
+    "budget_usd": null,
+    "signals": [
+     "networking_relevance",
+     "wants_refund_policy"
+    ]
+   },
+   "top": [
+    {
+     "investor": {
+      "id": "lead_017",
+      "name": "Eren Polat",
+      "segment": "investor",
+      "country": "US",
+      "city": "Houston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": [
+       "international_travel_cost",
+       "need_company_invoice"
+      ]
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_031",
+      "name": "Asya Bilgin",
+      "segment": "investor",
+      "country": "US",
+      "city": "Los Angeles",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "proposal_sent",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_088",
+      "name": "Aslı Kaya",
+      "segment": "investor",
+      "country": "US",
+      "city": "Boston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    }
+   ]
+  },
+  {
+   "founder": {
+    "id": "lead_200",
+    "name": "Burcu Avcı",
+    "segment": "founder",
+    "country": "US",
+    "city": "Washington DC",
+    "region": "US",
+    "languages": [
+     "tr-TR"
+    ],
+    "stage": "proposal_sent",
+    "attending": false,
+    "ticket": null,
+    "budget_usd": null,
+    "signals": []
+   },
+   "top": [
+    {
+     "investor": {
+      "id": "lead_017",
+      "name": "Eren Polat",
+      "segment": "investor",
+      "country": "US",
+      "city": "Houston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": [
+       "international_travel_cost",
+       "need_company_invoice"
+      ]
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_031",
+      "name": "Asya Bilgin",
+      "segment": "investor",
+      "country": "US",
+      "city": "Los Angeles",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "proposal_sent",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_088",
+      "name": "Aslı Kaya",
+      "segment": "investor",
+      "country": "US",
+      "city": "Boston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    }
+   ]
+  },
+  {
+   "founder": {
+    "id": "lead_443",
+    "name": "Sarp Yıldırım",
+    "segment": "founder",
+    "country": "US",
+    "city": "Miami",
+    "region": "US",
+    "languages": [
+     "tr-TR"
+    ],
+    "stage": "proposal_sent",
+    "attending": false,
+    "ticket": null,
+    "budget_usd": 100,
+    "signals": []
+   },
+   "top": [
+    {
+     "investor": {
+      "id": "lead_017",
+      "name": "Eren Polat",
+      "segment": "investor",
+      "country": "US",
+      "city": "Houston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": [
+       "international_travel_cost",
+       "need_company_invoice"
+      ]
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_031",
+      "name": "Asya Bilgin",
+      "segment": "investor",
+      "country": "US",
+      "city": "Los Angeles",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "proposal_sent",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_088",
+      "name": "Aslı Kaya",
+      "segment": "investor",
+      "country": "US",
+      "city": "Boston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (US)",
+      "shared language",
+      "Investor Pass"
+     ]
+    }
+   ]
+  },
+  {
+   "founder": {
+    "id": "lead_579",
+    "name": "Gizem Yıldırım",
+    "segment": "founder",
+    "country": "SE",
+    "city": "Stockholm",
+    "region": "EU",
+    "languages": [
+     "tr-TR"
+    ],
+    "stage": "proposal_sent",
+    "attending": false,
+    "ticket": null,
+    "budget_usd": 100,
+    "signals": []
+   },
+   "top": [
+    {
+     "investor": {
+      "id": "lead_657",
+      "name": "Bora Yılmaz",
+      "segment": "investor",
+      "country": "BE",
+      "city": "Brussels",
+      "region": "EU",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 60,
+     "why": [
+      "one attending",
+      "same market (EU)",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_007",
+      "name": "Derya Doğan",
+      "segment": "investor",
+      "country": "CA",
+      "city": "Toronto",
+      "region": "OTHER",
+      "languages": [
+       "en-US",
+       "tr-TR",
+       "tr-TR/en-US"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": []
+     },
+     "score": 52,
+     "why": [
+      "one attending",
+      "cross-border EU↔OTHER",
+      "shared language",
+      "Investor Pass"
+     ]
+    },
+    {
+     "investor": {
+      "id": "lead_017",
+      "name": "Eren Polat",
+      "segment": "investor",
+      "country": "US",
+      "city": "Houston",
+      "region": "US",
+      "languages": [
+       "tr-TR"
+      ],
+      "stage": "booked",
+      "attending": true,
+      "ticket": "pass_investor",
+      "budget_usd": null,
+      "signals": [
+       "international_travel_cost",
+       "need_company_invoice"
+      ]
+     },
+     "score": 52,
+     "why": [
+      "one attending",
+      "cross-border EU↔US",
+      "shared language",
+      "Investor Pass"
+     ]
+    }
+   ]
+  }
+ ]
+}

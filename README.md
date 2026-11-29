@@ -27,6 +27,22 @@ Autonomous sales agent for the Global Connect sandbox. Dev run result: **10/10 o
 100% policy compliance, 100% quote accuracy, 0 double orders, 0 consent violations,
 approval_source = message** (customer approval detected by the server from the conversation).
 
+## Beyond the MVP: the data flywheel
+The sales agent is the entry point; the conversations are the asset.
+
+1. **Sell** (built): calls, WhatsApp, e-mail, orders, marketing campaigns.
+2. **Learn** (built): every conversation becomes a structured profile — market, goal, budget,
+   objections, language, ticket — stored in the CRM and the timeline.
+3. **Match** (v0 built, `python3 -m agent.investor_matching`): founder ↔ investor scoring from
+   those profiles (both attending, market / cross-border fit, shared language, founder asked for
+   investor access, Investor Pass). Output: `demo/investor_matching.html`. `--request N` files
+   sandbox matchmaking *requests* — the organizer decides, nothing is promised.
+4. **Monetise** (next): when a founder gets investor interest, offer a paid *Investment readiness
+   pack* — one-pager and deck review, data-room checklist, term-sheet preparation, meeting summary
+   after the event — generated from the same profile data.
+5. **Next steps**: swipe-style founder/investor app, post-meeting summaries and co-invest signals,
+   LLM-written texts (OpenAI key in `.env`, still checked by the compliance layer).
+
 ## Run (Mac / any machine with Python 3.10+, no dependencies)
 ```bash
 git clone https://github.com/zhigulingo/test.git && cd test
@@ -37,6 +53,7 @@ python3 -m agent.main --leads lead_002,lead_010,lead_014   # specific leads
 python3 -m agent.main --all --workers 4 --serve            # everyone, keep listening
 python3 -m agent.marketing                                 # trigger campaigns
 python3 -m demo.dashboard --live 10                        # live dashboard -> demo/dashboard.html
+python3 -m agent.investor_matching                         # founder <-> investor matches (read-only)
 ```
 
 ## Architecture: 5 roles + hard guardrails

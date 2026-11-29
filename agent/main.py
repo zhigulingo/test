@@ -484,9 +484,33 @@ class Agent:
         except Exception as e:
             log(ev.get("lead_id"), "ERROR handling", t, repr(e))
 
-    def poll(self, idle_seconds, serve):
+    def check_run_switch(self, outreach_on_switch):
+        """Organizers may move the team key to a new (hidden) run: follow it."""
+        try:
+            rid = sbx.ok("GET", "/me")["run_id"]
+        except Exception:
+            return
+        if rid and rid != self.run_id:
+            log("RUN SWITCH", self.run_id, "->", rid)
+            self.run_id = rid
+            self.st = {"run_id": rid, "cursor": None, "seen": [], "orders": {}}
+            self.seen, self.ctx, self.sent = set(), {}, {}
+            self.k = Knowledge()
+            self.refresh_perms()
+            self.save()
+            if outreach_on_switch:
+                targets = [lid for lid, p in self.perms.items()
+                           if not p.get("opted_out_all") and p.get("deal_stage") != "not_interested"]
+                log("starting outreach on new run for", len(targets), "leads")
+                threading.Thread(target=lambda: list(ThreadPoolExecutor(4).map(self.outreach, targets)), daemon=True).start()
+
+    def poll(self, idle_seconds, serve, outreach_on_switch=False):
         last_activity = time.time()
+        last_check = time.time()
         while True:
+            if serve and time.time() - last_check > 60:
+                last_check = time.time()
+                self.check_run_switch(outreach_on_switch)
             cur = self.st.get("cursor")
             s, j, _ = sbx.call("GET", "/events?limit=100" + (f"&after={cur}" if cur else ""))
             if s >= 300:
@@ -531,15 +555,18 @@ def main():
         targets = []
     if targets and not a.skip_outreach:
         # start listening first so replies/approvals are handled while calls run
-        t = threading.Thread(target=agent.poll, args=(10 ** 9, True), daemon=True)
+        t = threading.Thread(target=agent.poll, args=(10 ** 9, True, a.all), daemon=True)
         t.start()
         with ThreadPoolExecutor(a.workers) as ex:
             list(ex.map(agent.outreach, targets))
         log("outreach done for", len(targets), "leads; waiting for replies")
+        if a.serve:
+            while True:  # keep listening (and following run switches) forever
+                time.sleep(60)
         time.sleep(a.idle)
         agent.save()
     else:
-        agent.poll(a.idle, a.serve)
+        agent.poll(a.idle, a.serve, a.all)
 
 
 if __name__ == "__main__":

@@ -7,11 +7,13 @@ Idempotency-Key, so a retried write can never create a duplicate.
 """
 import json, os, ssl, sys, time, uuid, urllib.request, urllib.error
 
-try:  # macOS python.org builds often lack system CA certs; certifi fixes that
-    import certifi
-    _SSL = ssl.create_default_context(cafile=certifi.where())
-except Exception:
-    _SSL = ssl.create_default_context()
+_SSL = ssl.create_default_context()  # honours SSL_CERT_FILE and system CAs
+if sys.platform == "darwin" and not os.environ.get("SSL_CERT_FILE"):
+    try:  # python.org builds on macOS often ship without CA certs
+        import certifi
+        _SSL = ssl.create_default_context(cafile=certifi.where())
+    except Exception:
+        pass
 
 
 def _load_dotenv():

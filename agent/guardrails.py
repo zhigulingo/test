@@ -7,9 +7,9 @@ TR_WORDS = {"ve", "bir", "bu", "ne", "mi", "mı", "için", "evet", "hayır", "te
 EN_WORDS = {"the", "is", "and", "you", "i", "what", "how", "price", "ticket", "can", "would", "do",
             "does", "thanks", "thank", "please", "yes", "my", "is", "it", "for", "with", "about", "event"}
 
-OPT_OUT = [r"yazmay[ıi]n", r"aramay[ıi]n", r"rahats[ıi]z etmey", r"ileti[şs]im istem", r"listeden", r"mesaj atmay",
+OPT_OUT = [r"ileti[şs]ime ge[çc]mey", r"hi[çc]bir kanaldan", r"benimle ileti[şs]im", r"beni aramay", r"yazmay[ıi]n", r"aramay[ıi]n", r"rahats[ıi]z etmey", r"ileti[şs]im istem", r"listeden", r"mesaj atmay",
            r"\bunsubscribe\b", r"\bstop\b", r"do ?n[o']?t (contact|call|message|text|email|write)",
-           r"no more (messages|calls|emails)", r"remove me", r"bir daha (aramay|yazmay)"]
+           r"no more (messages|calls|emails)", r"remove me", r"stop (contacting|messaging|calling)", r"don'?t (contact|reach) me", r"bir daha (aramay|yazmay)"]
 NOT_INTERESTED = [r"ilgilenmiyorum", r"istemiyorum", r"almayaca", r"not interested", r"no thanks", r"pass on"]
 
 # claims the agent must never make
@@ -32,6 +32,14 @@ def detect_lang(text):
 
 def matches(text, patterns):
     return any(re.search(p, text, re.I) for p in patterns)
+
+
+YES = [r"\bevet\b", r"onayl[ıi]yorum", r"almak istiyorum", r"devam edelim", r"\byes\b", r"go ahead", r"i approve",
+       r"please (proceed|book)", r"let'?s do it"]
+
+
+def is_yes(text):
+    return matches(text, YES) and not matches(text, NOT_INTERESTED)
 
 
 def is_opt_out(text):

@@ -37,6 +37,7 @@ class Agent:
         self.st = st
         self.seen = set(st["seen"])
         self.ctx = {}
+        self.sent = {}
         self.perms = {}
         self.refresh_perms()
 
@@ -99,6 +100,8 @@ class Agent:
             log(c.id, "403 from server, channel suppressed:", (j.get("error") or {}).get("code"))
             return None
         c.outbound += 1
+        with lock:
+            self.sent[j["message_id"]] = (c.id, channel, text, lang, body.get("subject"))
         log(c.id, f"-> {channel}: {text[:90]}")
         return j
 
@@ -278,13 +281,21 @@ class Agent:
                 closing = True
             s, t, _ = sbx.call("POST", f"/simulations/{sid}/turns", {"text": text}, idem=key("turn", sid, turns))
             log(c.id, f"  -> {text[:90]}")
+            cust = ((t or {}).get("next") or {}).get("text", "") if s < 300 else ""
             if s >= 300 or (t.get("state") not in (None, "in_progress")):
                 break
-            cust = (t.get("next") or {}).get("text", "")
             log(c.id, f"  <- {cust[:90]}")
             if closing:
                 break
+        if G.is_opt_out(cust):
+            for ch in G.opted_out_channels(cust):
+                c.suppressed.add(ch)
         s, end, _ = sbx.call("POST", f"/simulations/{sid}/end", {}, idem=key("end", sid))
+        if s >= 300:  # already ended by the server (e.g. customer opted out)
+            s, end, _ = sbx.call("GET", f"/simulations/{sid}")
+        if (end or {}).get("disposition") == "opted_out":
+            c.suppressed |= {"voice", "whatsapp", "email"}
+            c.notes.append("Customer opted out of all contact during the call")
         summ = (end or {}).get("summary") or {}
         prefs = summ.get("extracted_prefs") or {}
         if prefs.get("budget_usd"):
@@ -320,9 +331,15 @@ class Agent:
                 log(lead_id, "skip: already has order", c.order_id)
                 return
             called = self.allowed(c, "voice") and self.call(c)
-            if c.suppressed >= {"voice", "whatsapp", "email"} or "Not interested on call" in c.notes:
+            if "Not interested on call" in c.notes:
                 self.patch(c, deal_stage="not_interested", notes=" ".join(c.notes) or None,
                            next_action="Do not contact")
+                return
+            self.refresh_perms()
+            c.perms = self.perms.get(c.id, c.perms)
+            if c.perms.get("opted_out_all") or c.suppressed >= {"voice", "whatsapp", "email"}:
+                self.patch(c, deal_stage="not_interested", next_action="Do not contact (opted out)",
+                           notes=" ".join(c.notes) or "Opted out")
                 return
             q = c.quote or self.ensure_quote(c)
             if not q:
@@ -370,6 +387,11 @@ class Agent:
         if c.order_id or c.outbound >= MAX_REPLIES_PER_LEAD + 1:
             return
         it = R.intents(text)
+        if G.is_yes(text) and "?" not in text:
+            log(c.id, "looks like approval; waiting for customer.approval_recorded")
+            return
+        if "?" not in text and not (it - {"closing"}):
+            return  # thanks / goodbye: nothing to answer, do not spam
         if "budget" in it and "budget" in c.objections and not (it - {"budget", "price", "closing"}):
             # same objection again: do not repeat the pitch, leave it with the customer
             self.activity(c, "follow_up_task", f"Budget objection repeated on {ch}; no further push. Revisit if campaigns change.")
@@ -420,14 +442,39 @@ class Agent:
             c.quote = sbx.ok("GET", f"/quotes/{d['quote_id']}")
         self.close_sale(c, d["quote_id"], d.get("approval_id"))
 
+    def on_delivery(self, ev):
+        d = ev.get("payload") or ev.get("data") or {}
+        if d.get("status") not in ("failed", "bounced", "undeliverable"):
+            return
+        info = self.sent.get(d.get("message_id"))
+        log(ev["lead_id"], f"delivery {d.get('status')} on {d.get('channel')}")
+        if not info:
+            return
+        lead_id, ch, text, lang, subject = info
+        c = self.get_ctx(lead_id)
+        alt = next((x for x in ("whatsapp", "email") if x != ch and self.allowed(c, x)), None)
+        if alt:
+            self.send(c, alt, text, lang, subject=subject)
+            self.activity(c, "touchpoint", f"{ch} message {d.get('status')}; resent via {alt}.")
+        else:
+            self.activity(c, "follow_up_task", f"{ch} message {d.get('status')} and no other consented channel.")
+
     def handle(self, ev):
         t = ev["event_type"]
         try:
-            if t == "message.received":
+            if t.startswith("message.") and t != "message.received":
+                self.on_delivery(ev)
+            elif t == "message.received":
                 self.on_message(ev)
             elif t == "customer.approval_recorded":
                 self.on_approval(ev)
-            elif "opt" in t or "consent" in t or t == "lead.updated":
+            elif t == "consent.revoked":
+                d = ev.get("payload") or {}
+                c = self.get_ctx(ev["lead_id"])
+                c.suppressed |= {"voice", "whatsapp", "email"} if d.get("scope") == "all" else {d.get("channel")}
+                log(c.id, "consent revoked:", d)
+                self.refresh_perms()
+            elif "opt" in t or "consent" in t:
                 self.refresh_perms()
             elif t in ("eligibility.approved", "eligibility.rejected"):
                 c = self.get_ctx(ev["lead_id"])

@@ -173,10 +173,10 @@ class Caller:
         if ctx.lang == "en":
             return (f"Hello {ctx.name}, this is the Global Connect AI sales assistant (a synthetic call). "
                     f"Global Connect is on {dates(k, 'en')} in Istanbul; {pitch(ctx, k, 'en')}. "
-                    "What would you most like to get from the event, and what budget do you have in mind?")
+                    "What would you most like to get from the event?")
         return (f"Merhaba {ctx.name}, ben Global Connect’in yapay zekâ satış asistanıyım (sentetik bir görüşme). "
                 f"Global Connect {dates(k, 'tr')} tarihlerinde İstanbul’da; {pitch(ctx, k, 'tr')}. "
-                "Etkinlikten en çok ne bekliyorsunuz, aklınızdaki bütçe nedir?")
+                "Etkinlikten en çok ne bekliyorsunuz?")
 
 
 class Messenger:

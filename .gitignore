@@ -4,3 +4,4 @@ __pycache__/
 agent/state.json
 demo/dashboard.html
 agent/marketing_log.json
+handoff/
